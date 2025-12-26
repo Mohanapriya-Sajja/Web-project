@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Self Assessment | Student Mental Health</title>
+    <link rel="stylesheet" href="self-test.css">
+</head>
+<body>
+
+<header>
+    <h1>Self Assessment Test</h1>
+    <p>Understand your current well-being</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="groups.html">Support Groups</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="container">
+    <form id="assessmentForm">
+        <h3>Answer honestly based on the past few weeks</h3>
+
+        <p>1. How often do you feel stressed about your studies?</p>
+        <label><input type="radio" name="q1"> Rarely</label><br>
+        <label><input type="radio" name="q1"> Sometimes</label><br>
+        <label><input type="radio" name="q1"> Often</label><br>
+
+        <p>2. How well are you able to concentrate on daily tasks?</p>
+        <label><input type="radio" name="q2"> Very well</label><br>
+        <label><input type="radio" name="q2"> Moderately</label><br>
+        <label><input type="radio" name="q2"> With difficulty</label><br>
+
+        <p>3. How often do you feel relaxed during the day?</p>
+        <label><input type="radio" name="q3"> Most of the time</label><br>
+        <label><input type="radio" name="q3"> Sometimes</label><br>
+        <label><input type="radio" name="q3"> Rarely</label><br>
+
+        <p>4. How is your sleep quality?</p>
+        <label><input type="radio" name="q4"> Good</label><br>
+        <label><input type="radio" name="q4"> Average</label><br>
+        <label><input type="radio" name="q4"> Poor</label><br>
+
+        <p>5. Do you feel comfortable talking to someone when you are worried?</p>
+        <label><input type="radio" name="q5"> Yes</label><br>
+        <label><input type="radio" name="q5"> Sometimes</label><br>
+        <label><input type="radio" name="q5"> No</label><br><br>
+
+        <button type="button" onclick="showResult()">Submit</button>
+    </form>
+
+    <div id="result" class="result"></div>
+</section>
+
+<script>
+function showResult() {
+    document.getElementById("result").innerHTML =
+        "Thank you for completing the assessment.<br>" +
+        "If you feel stressed, consider joining a support group or talking to a counselor.";
+}
+</script>
+
+</body>
+</html>

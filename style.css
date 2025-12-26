@@ -1,0 +1,57 @@
+body {
+    font-family: Segoe UI, Arial;
+    margin: 0;
+    background-color:rgb(249, 196, 131);
+}
+
+header {
+    background-color:rgb(53, 135, 138);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background:#1f6f8b;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    color: white;
+
+}
+a:hover{
+    color: #68a6bd;
+}
+img{
+    text-align: center;
+    width: 350px;
+    height: 320px;
+    align-items: center;
+}
+h2{
+    text-align: center;
+    font-size: 45px;
+    color: brown;
+}
+
+
+footer {
+    background-color:#68a6bd;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    bottom:0;
+    position:fixed;
+    width:100%;
+}
+div{
+    text-align: center;
+}
+pre{
+    font-size: 20px;
+}
